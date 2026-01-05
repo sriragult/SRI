@@ -1,0 +1,5 @@
+{
+  "name": "Copy of SpamGuard AI Classifier",
+  "description": "A sophisticated email classification tool using Naive Bayes and Gemini AI to detect spam. Features real-time word analysis, statistical probability scores, and semantic reasoning inspired by Kaggle datasets.",
+  "requestFramePermissions": []
+}
